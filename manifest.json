@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Network Traffic Inspector",
+  "version": "1.0.0",
+  "description": "Inspects network traffic and protocols in a side panel.",
+  "permissions": [
+    "sidePanel",
+    "webRequest",
+    "tabs",
+    "storage",
+    "downloads",
+    "debugger",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {}
+}
