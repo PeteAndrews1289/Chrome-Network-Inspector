@@ -24,7 +24,7 @@ This extension is built for development and is not currently published on the Ch
 
 1. Clone this repository to your local machine:
    ```bash
-   git clone https://github.com/yourusername/chrome-network-inspector.git
+   git clone https://github.com/PeteAndrews1289/Chrome-Network-Inspector.git
    ```
 2. Open Google Chrome and navigate to `chrome://extensions/`.
 3. Enable **Developer mode** by toggling the switch in the top right corner.
